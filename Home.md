@@ -14,6 +14,7 @@ La función constructora se utiliza para inicializar todos los atributos de la c
 En los lenguajes de programación Java, C# y C, existe un concepto llamado constructores múltiples donde podemos crear tantos constructores como queramos para una sola clase. Una forma común de sortear esta limitación es usar un constructor de parámetros predeterminado. El constructor de parámetros predeterminado asigna el valor especificado al atributo de clase si se especifica un valor al crear el objeto.
 
 Bibliografía.
+
 https://uniwebsidad.com/libros/python/capitulo-5/programacion-orientada-a-objetos
 https://aprendeconalf.es/docencia/python/manual/objetos/
 https://www.delftstack.com/es/howto/python/python-multiple-constructors/#:~:text=Constructores%20en%20Python,-En%20lenguajes%20de&text=La%20funci%C3%B3n%20constructora%20se%20utiliza,()%20para%20todas%20las%20clases.
