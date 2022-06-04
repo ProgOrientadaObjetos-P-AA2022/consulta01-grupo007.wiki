@@ -13,7 +13,13 @@ Las clases en sí mismas no son más que plantillas que nos ayudarán a crear ob
 La función constructora se utiliza para inicializar todos los atributos de la clase. El nombre de esta función constructora es el mismo que el de la clase. El concepto de función constructora es el mismo en Python pero, el nombre de la función constructora es __init__() para todas las clases.  El constructor en Python siempre toma un parámetro, es decir, un puntero al objeto que llama.
 En los lenguajes de programación Java, C# y C, existe un concepto llamado constructores múltiples donde podemos crear tantos constructores como queramos para una sola clase. Una forma común de sortear esta limitación es usar un constructor de parámetros predeterminado. El constructor de parámetros predeterminado asigna el valor especificado al atributo de clase si se especifica un valor al crear el objeto.
 
-**Bibliografía**
+**Integrantes**
+
+- Jhandry Solórzano
+
+- Pablo Ramón
+
+**Referencias bibliografía**
 
 https://uniwebsidad.com/libros/python/capitulo-5/programacion-orientada-a-objetos
 https://aprendeconalf.es/docencia/python/manual/objetos/
